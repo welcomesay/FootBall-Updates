@@ -1,1 +1,1 @@
-{"version": "1.0.7", "packageUrl": "https://github.com/welcomesay/FootBall-Updates/releases/download/v1.0.7/OddsMonitor-ResultCenter-win-x64.zip", "sha256": "1E13928FA52A569D0DA56AA0BAB45738C07AFC7CE799B750504E4970EB761611", "size": 87002267, "notes": "新增云端同步设置，预填 Cloudflare 地址，上传密钥加密保存。"}
+{"version": "1.0.8", "packageUrl": "https://github.com/welcomesay/FootBall-Updates/releases/download/v1.0.8/OddsMonitor-ResultCenter-win-x64.zip", "sha256": "19A22DCB6C8D5557807AD5CEE778AF2D28FCE17808B718311726B71F55713F4E", "size": 87164511, "notes": "赛果中心改用捷报比分完场回查，支持北京时间跨日及杯赛常规时间比分。"}
